@@ -1,0 +1,39 @@
+{
+  "name": "J.A.R.V.I.S",
+  "identifier": "io.github.galaxyrevoked.jarvis",
+  "subtitle": "Your personal J.A.R.V.I.S",
+  "iconURL": "https://raw.githubusercontent.com/GalaxyRevoked/jarvis-iphone-releases/main/icon.png",
+  "tintColor": "#3FD4FF",
+  "apps": [
+    {
+      "name": "J.A.R.V.I.S",
+      "bundleIdentifier": "com.jarvis.hud",
+      "developerName": "GalaxyRevoked",
+      "subtitle": "Personal assistant",
+      "localizedDescription": "J.A.R.V.I.S on your iPhone: say \"Jarvis\" (even with the app closed), rings you like a real call, and thinks on-device with Apple Intelligence when your PC is off.",
+      "iconURL": "https://raw.githubusercontent.com/GalaxyRevoked/jarvis-iphone-releases/main/icon.png",
+      "tintColor": "#3FD4FF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "date": "2026-12-07T14:07:12Z",
+          "downloadURL": "https://github.com/GalaxyRevoked/jarvis-iphone-releases/releases/download/v1.0.4/Jarvis.ipa",
+          "size": 1280051,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "So your PC can find this iPhone even when J.A.R.V.I.S is in the background.",
+          "NSLocationWhenInUseUsageDescription": "So \u201cwhere\u2019s my phone\u201d works from your PC.",
+          "NSMicrophoneUsageDescription": "J.A.R.V.I.S listens for \u201cJarvis\u201d and to what you say next.",
+          "NSSpeechRecognitionUsageDescription": "Your speech is turned into text on this iPhone so J.A.R.V.I.S can understand you."
+        }
+      }
+    }
+  ],
+  "news": []
+}
