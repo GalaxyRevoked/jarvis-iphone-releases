@@ -16,11 +16,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.0.4",
-          "buildVersion": "4",
-          "date": "2026-12-07T14:07:12Z",
-          "downloadURL": "https://github.com/GalaxyRevoked/jarvis-iphone-releases/releases/download/v1.0.4/Jarvis.ipa",
-          "size": 1280051,
+          "version": "1.0.5",
+          "buildVersion": "5",
+          "date": "2026-12-07T14:08:45Z",
+          "downloadURL": "https://github.com/GalaxyRevoked/jarvis-iphone-releases/releases/download/v1.0.5/Jarvis.ipa",
+          "size": 1280063,
           "minOSVersion": "17.0"
         }
       ],
